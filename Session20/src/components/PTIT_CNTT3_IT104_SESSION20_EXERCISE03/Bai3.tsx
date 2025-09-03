@@ -1,0 +1,12 @@
+import { useEffect } from 'react'
+
+export default function Bai3() {
+    useEffect(() => {
+        console.log("Component đã được render lần đầu!");
+    }, []);
+    return (
+        <div>
+            <h1>Chào mừng bạn đến với ứng dụng của tôi!</h1>
+        </div>
+    )
+}
